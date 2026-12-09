@@ -49,6 +49,22 @@ npm run demo
 
 O comando inicia uma API temporária em memória, cria duas contas e faz um depósito, uma transferência e um saque por HTTP. Ao final, mostra os saldos calculados. Essa demonstração é isolada e **não modifica** o banco de dados persistente.
 
+Saída esperada:
+
+```text
+Demonstração da API de transações bancárias
+✓ Contas criadas: Maria Silva e João Santos
+✓ Depósito: R$ 50.00
+✓ Transferência: R$ 12.50
+✓ Saque: R$ 2.50
+
+Saldos finais:
+- Maria Silva: R$ 37,50
+- João Santos: R$ 10,00
+
+Demonstração concluída. Nenhum dado persistente foi alterado.
+```
+
 ## Exemplo rápido
 
 Crie uma conta:
